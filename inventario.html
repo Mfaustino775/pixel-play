@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <!-- <link rel="stylesheet" href="css/style.css">  -->
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script> 
+    <!--FONTES-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bungee&display=swap" rel="stylesheet">
+<!--TITULO-->
+    <title>Pixel Play-Inventario</title>
+</head>
+<body class="min-h-screen flex flex-col bg-base-200 bg-[url(/img/fundosite.webp)] bg-no-repeat bg-cover ">
+        <div class="container mx-auto px-4 py-8 bg-[url(img/fundosite.webp)] bg-no-repeat bg-cover ">
+          <h1 class="text-3xl font-bold mb-6 flex text-white font-[Bungee]">Inventário</h1>
+          <div class="mb-6 w-full flex justify-start">
+            <a href="index.html">
+              <button class="btn bg-white text-violet-900 hover:bg-violet-100 border-none">Voltar</button>
+            </a>
+          </div>
+      
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
+            <!-- Card 1 -->
+            <div class="card bg-base-100 w-80 shadow-md transform transition duration-300 hover:scale-105 hover:shadow-xl">
+              <figure>
+                <img
+                  src="img/lamina.webp"
+                  alt="Espadas" />
+              </figure>
+              <div class="card-body">
+                <h2 class="card-title">
+                    Lâmina do Crepúsculo
+                  <div class="badge badge-secondary">NEW</div>
+                </h2>
+                <p>
+                    Efeito:
+                    
+                    Causa +16 de dano em ataques noturnos.
+                    <br>
+                    Permite ao portador se fundir brevemente às sombras por até 10 segundos, ficando invisível nesse período (1 uso por descanso curto).
+                    História: Forjada por um elfo sombrio que buscava equilibrar luz e trevas, a lâmina pulsa com um brilho violeta ao pôr do sol.</p>
+                <div class="card-actions justify-end">
+                  <div class="badge badge-outline">Raridade: Rara</div>
+                </div>
+              </div>
+            </div>
+      
+            <!-- Card 2 -->
+            <div class="card bg-base-100 w-80 shadow-md transform transition duration-300 hover:scale-105 hover:shadow-xl">
+              <figure>
+                <img
+                  src="img/amuleto.webp"
+                  alt="Item" />
+              </figure>
+              <div class="card-body">
+                <h2 class="card-title">
+                    Amuleto da Voz Ancestral
+                </h2>
+                <p>Causa +16 de dano necrótico em ataques noturnos.
+                    <br>
+                    Permite ao portador se fundir brevemente às sombras por até 10 segundos, ficando invisível nesse período (1 uso por descanso curto).
+                    História: Forjada por um elfo sombrio que buscava equilibrar luz e trevas, a lâmina pulsa com um brilho violeta ao pôr do sol..</p>
+                <div class="card-actions justify-end">
+                  <div class="badge badge-outline">Raridade: Incomum</div>
+
+                </div>
+              </div>
+            </div>
+      
+            <!-- Card 3 -->
+            <div class="card bg-base-100 w-80 shadow-md transform transition duration-300 hover:scale-105 hover:shadow-xl">
+              <figure>
+                <img
+                  src="img/grimorio.webp"
+                  alt="Item" />
+              </figure>
+              <div class="card-body">
+                <h2 class="card-title">
+                    Grimório das Chamas Silenciosas
+                </h2>
+                <p>Concede acesso ao feitiço “Chama Silenciosa”, que incendeia sem emitir som nem fumaça.
+                    <br>
+                    Todos os feitiços de fogo lançados pelo portador ignoram resistência a fogo por 1 minuto após o uso do livro (1x por dia).
+                    História: Criado por um mago que vivia entre bibliotecas antigas, tem as bordas queimadas, mas nenhuma página danificada..</p>
+                <div class="card-actions justify-end">
+                  <div class="badge badge-outline">Raridade: Muito rara</div>
+                </div>
+              </div>
+            </div>
+      
+            <!-- Card 4 -->
+            <div class="card bg-base-100 w-80 shadow-md transform transition duration-300 hover:scale-105 hover:shadow-xl">
+              <figure>
+                <img
+                  src="img/anel.webp"
+                  alt="Item" />
+              </figure>
+              <div class="card-body">
+                <h2 class="card-title">
+                    Anel do Tempo Fragmentado
+                </h2>
+                <p>Uma vez por dia, o portador pode retroceder 6 segundos no tempo (equivalente a um turno completo).
+                    <br>
+                    Porém, cada uso consome parte da sanidade: após 3 usos, o personagem deve fazer um teste de Sabedoria (CD 15) ou sofrer confusão por 1 minuto.</p>
+                <div class="card-actions justify-end">
+                  <div class="badge badge-outline">Raridade: Lendário</div>
+                  
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <footer class="bg-violet-900 py-6 flex flex-col items-center justify-center mt-auto">
+          <nav class="flex gap-6 text-white text-lg">
+              <a href="#" class="hover:text-violet-300 transition">Sobre</a>
+              <a href="#" class="hover:text-violet-300 transition">Contato</a>
+              <a href="#" class="hover:text-violet-300 transition">Suporte</a>
+              <a href="#" class="hover:text-violet-300 transition">Termos</a>
+          </nav>
+          <p class="text-sm text-violet-200 mt-4">&copy; 2025 Pixel Play. Todos os direitos reservados.</p>
+        </footer>
+      </body>
+      </html>

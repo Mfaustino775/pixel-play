@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bungee&display=swap" rel="stylesheet">
+    <title>Pixel Play - Upgrade</title>
+</head>
+<body class="min-h-screen flex flex-col bg-base-200 bg-[url(/img/fundosite.webp)] bg-no-repeat bg-cover">
+    <div class="container mx-auto px-4 py-8">
+        <div class="flex items-center justify-between mb-6">
+            <h1 class="text-3xl font-bold text-white font-[Bungee]">Upgrade de Itens</h1>
+            <div class="flex gap-3">
+                <a href="index.html">
+                    <button class="btn bg-white text-violet-900 hover:bg-violet-100 border-none">Voltar</button>
+                </a>
+                <a href="inventario.html">
+                    <button class="btn bg-white text-violet-900 hover:bg-violet-100 border-none">Inventário</button>
+                </a>
+            </div>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+            <div class="lg:col-span-1 card bg-base-100 shadow-md">
+                <div class="card-body">
+                    <h2 class="card-title">Selecionar Item</h2>
+                    <label class="form-control w-full">
+                        <div class="label">
+                            <span class="label-text">Item</span>
+                        </div>
+                        <select id="itemSelect" class="select select-bordered w-full">
+                            <!-- Populado via JS -->
+                        </select>
+                    </label>
+
+                    <div class="divider">Ação</div>
+                    <button id="btnMelhorar" class="btn btn-primary">Melhorar</button>
+                    <p id="msg" class="text-sm text-gray-500 mt-2"></p>
+                </div>
+            </div>
+
+            <div class="lg:col-span-2 card bg-base-100 shadow-md">
+                <div class="card-body">
+                    <div class="flex items-center gap-4 mb-2">
+                        <img id="itemImg" src="" alt="Item" class="w-20 h-20 object-cover rounded" />
+                        <div>
+                            <h2 id="itemNome" class="text-2xl font-semibold">—</h2>
+                            <div id="itemRaridade" class="badge badge-outline">Raridade: —</div>
+                        </div>
+                    </div>
+                    <p id="itemDesc" class="opacity-80">Selecione um item para ver detalhes.</p>
+
+                    <div class="divider">Upgrades e Vantagens</div>
+                    <ul id="upgradeLista" class="list-disc pl-6 space-y-1">
+                        <!-- Itens renderizados via JS -->
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="bg-violet-900 py-6 flex flex-col items-center justify-center mt-auto">
+        <nav class="flex gap-6 text-white text-lg">
+            <a href="#" class="hover:text-violet-300 transition">Sobre</a>
+            <a href="#" class="hover:text-violet-300 transition">Contato</a>
+            <a href="#" class="hover:text-violet-300 transition">Suporte</a>
+            <a href="#" class="hover:text-violet-300 transition">Termos</a>
+        </nav>
+        <p class="text-sm text-violet-200 mt-4">&copy; 2025 Pixel Play. Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
+
